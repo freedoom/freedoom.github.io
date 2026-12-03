@@ -80,8 +80,8 @@ https://github.com/mkrupczak3/Freedoom-for-Android/releases/latest[APK].
 
 Freedoom is a project with constant, active development. If you would
 like to check out the current progress of the project, you may want to
-see an automated http://freedoom.soulsphere.org/[build of the latest
-version in Git].
+see an automated link:dev-builds.html[build of the latest version in
+Git].
 
 == Previous releases
 
