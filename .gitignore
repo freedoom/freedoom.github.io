@@ -4,5 +4,4 @@
 *.swp
 *~
 
-# A marker that indicates that the build was attempted at least once.
-/.built
+_site

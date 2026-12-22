@@ -1,0 +1,9 @@
+title: Freedoom
+description: >-
+  Freedoom is a free content game based on the Doom engine.
+url: https://freedoom.github.io
+
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
