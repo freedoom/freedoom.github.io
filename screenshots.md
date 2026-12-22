@@ -12,7 +12,7 @@ screenshot-taker wants (e.g., setting
 to 6 to un-blur nearby sprite and texture pixels), though the thumbnails
 will be cropped to 320x240 to match the Chocolate.
 
-# Phase 1 {#_phase_1}
+## Phase 1 {#_phase_1}
 
 The following screenshots are from *Freedoom: Phase 1* on Chocolate
 Doom:
@@ -29,7 +29,7 @@ The following screenshots are from *Freedoom: Phase 1* on GZDoom:
 ![](img/screenshots/tn_p1_7.jpg){link="img/screenshots/p1_7.jpg"}
 ![](img/screenshots/tn_p1_8.jpg){link="img/screenshots/p1_8.jpg"}
 
-# Phase 2 {#_phase_2}
+## Phase 2 {#_phase_2}
 
 The following screenshots are from *Freedoom: Phase 2* on Chocolate
 Doom:
@@ -46,7 +46,7 @@ The following screenshots are from *Freedoom: Phase 2* on GZDoom:
 ![](img/screenshots/tn_p2_7.jpg){link="img/screenshots/p2_7.jpg"}
 ![](img/screenshots/tn_p2_8.jpg){link="img/screenshots/p2_8.jpg"}
 
-# FreeDM {#_freedm}
+## FreeDM {#_freedm}
 
 The following screenshots are from *FreeDM* on Chocolate Doom:
 
@@ -62,7 +62,7 @@ The following screenshots are from *FreeDM* on GZDoom:
 ![](img/screenshots/tn_dm_7.jpg){link="img/screenshots/dm_7.jpg"}
 ![](img/screenshots/tn_dm_8.jpg){link="img/screenshots/dm_8.jpg"}
 
-# Copyright licenses for these screenshots {#_copyright_licenses_for_these_screenshots}
+## Copyright licenses for these screenshots {#_copyright_licenses_for_these_screenshots}
 
 These screenshots are all available for reuse under the same license as
 *Freedoom* itself, which may be found at

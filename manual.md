@@ -18,7 +18,7 @@ Join the Freedoom Discord and ask how you can help out.
 ![](img/printed-freedoom-manual.jpg)
 :::
 
-# Printed manuals {#_printed_manuals}
+## Printed manuals {#_printed_manuals}
 
 Printed copies of the manual are now available to purchase on Lulu.com.
 Click below to purchase your copy.

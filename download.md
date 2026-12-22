@@ -1,7 +1,7 @@
 ---
 title: Download
 ---
-# Game data {#_game_data}
+## Game data {#_game_data}
 
 *Freedoom* is available in two versions, the first of which is a
 single-player focused game, split in two parts, each of which is
@@ -44,7 +44,7 @@ To verify the ZIP files linked to above check out the assets attached to
 release](https://github.com/freedoom/freedoom/releases/tag/v0.13.0),
 which includes the digital signatures and checksums / hashes.
 
-# Engine {#_engine}
+## Engine {#_engine}
 
 *Freedoom* requires the additional download of a game engine to play.
 The following engines are recommended by the *Freedoom* project:
@@ -87,7 +87,7 @@ These engines, and [many others](https://doomwiki.org/wiki/Source_port),
 are made possible thanks to the *Doom* engine being released as [free
 software](https://www.gnu.org/philosophy/free-sw.html) in 1997.
 
-## Android {#_android}
+### Android {#_android}
 
 The *Freedoom* project does not officially support any engines nor
 forks, though we would like to note for convenience that there is a
@@ -97,13 +97,13 @@ Store](https://play.google.com/store/apps/details?id=net.nullsum.freedoom),
 or as an installable
 [APK](https://github.com/mkrupczak3/Freedoom-for-Android/releases/latest).
 
-# Development snapshots {#_development_snapshots}
+## Development snapshots {#_development_snapshots}
 
 Freedoom is a project with constant, active development. If you would
 like to check out the current progress of the project, you may want to
 see an automated [build of the latest version in Git](dev-builds.html).
 
-# Previous releases {#_previous_releases}
+## Previous releases {#_previous_releases}
 
 Freedoom is an old project with many past releases, you may find some of
 them on the [GitHub release

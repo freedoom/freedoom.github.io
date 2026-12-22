@@ -15,11 +15,11 @@ original *Doom* games by *Doom* fans and artists over the decades.
 For more information, please see the [What is Freedoom?](about.html)
 page.
 
-# Project News {#_project_news}
+## Project News {#_project_news}
 
-## [2024-01-29: Freedoom 0.13.0 released](#freedoom-0.13.0)[]{#freedoom-0.13.0} {#_2024_01_29:_freedoom_0_13_0_released}
+### [2024-01-29: Freedoom 0.13.0 released](#freedoom-0.13.0)[]{#freedoom-0.13.0} {#_2024_01_29:_freedoom_0_13_0_released}
 
-### General {#_general}
+#### General {#_general}
 
 - Improved vanilla compatibility.
 
@@ -31,7 +31,7 @@ page.
 
   - Savegame buffer overflow errors remain.
 
-### Levels {#_levels}
+#### Levels {#_levels}
 
 - Relevant Eureka warnings fixed.
 
@@ -44,18 +44,18 @@ page.
 
 - Fixed and standardized secret exits.
 
-### Manual {#_manual}
+#### Manual {#_manual}
 
 - French and Spanish translations.
 
 - Sections added to highlight project mandate and additional
   accessibility options.
 
-### Misc {#_misc}
+#### Misc {#_misc}
 
 - Adds automatic labeling to pull requests.
 
-### Monsters {#_monsters}
+#### Monsters {#_monsters}
 
 - New minigunner.
 
@@ -65,15 +65,15 @@ page.
 
 - The octaminator, which replaces the dark soldier.
 
-### Music {#_music}
+#### Music {#_music}
 
 - Lots of new music including most of FreeDM music.
 
-### Sounds {#_sounds}
+#### Sounds {#_sounds}
 
 - New boss brain sounds.
 
-### Visuals {#_visuals}
+#### Visuals {#_visuals}
 
 - Colorblind-friendly keys and key indicators.
 
@@ -81,7 +81,7 @@ page.
 
 - Improved kerning for menu text.
 
-### Weapons {#_weapons}
+#### Weapons {#_weapons}
 
 - Improved weapon sprites generally.
 
@@ -91,7 +91,7 @@ page.
 
 - Double-barreled shotgun flash timing bug fixed in built-in DeHackEd.
 
-### Textures {#_textures}
+#### Textures {#_textures}
 
 - Esa Repo (Espi)'s old STAR\* textures are now included under ESPI\*.
 
@@ -104,9 +104,9 @@ page.
 - Wolfenstein replacements completely redone, designed to work as
   seamlessly with other textures as possible. A few are also added.
 
-## [2019-10-22: Freedoom 0.12.1 released](#freedoom-0.12.1)[]{#freedoom-0.12.1} {#_2019_10_22:_freedoom_0_12_1_released}
+### [2019-10-22: Freedoom 0.12.1 released](#freedoom-0.12.1)[]{#freedoom-0.12.1} {#_2019_10_22:_freedoom_0_12_1_released}
 
-### General {#_general_2}
+#### General {#_general_2}
 
 - The HTML documentation (eg, NEWS and README files) are generated with
   a style based on *Freedoom*'s own website, rather than the default
@@ -116,16 +116,16 @@ page.
   vanilla quirks that could cause it to desync in some (but not all)
   conditions.
 
-### Levels {#_levels_2}
+#### Levels {#_levels_2}
 
 - The sailor monster type is formally banished from *Freedoom*'s own
   levels, and remaining uses of it were removed.
 
-### Manual {#_manual_2}
+#### Manual {#_manual_2}
 
 - Incongruities between the actual game and manual have been fixed.
 
-### Build system {#_build_system}
+#### Build system {#_build_system}
 
 - The `make` `install` targets have been consolidated to behave more
   similarly to how the pre-built zip distributions are: a split between
@@ -133,9 +133,9 @@ page.
   IWADs independently (and thus getting their own /usr/share/doc
   directories, for instance).
 
-## [2019-10-10: Freedoom 0.12.0 released](#freedoom-0.12.0)[]{#freedoom-0.12.0} {#_2019_10_10:_freedoom_0_12_0_released}
+### [2019-10-10: Freedoom 0.12.0 released](#freedoom-0.12.0)[]{#freedoom-0.12.0} {#_2019_10_10:_freedoom_0_12_0_released}
 
-### General {#_general_3}
+#### General {#_general_3}
 
 - We now have a manual rendered to beautiful PDF format. Thanks to Simon
   Howard, the project's founder.
@@ -148,7 +148,7 @@ page.
   side of things. *Final Doom*-specific maps and mods may never look
   completely right in *Freedoom*, as a result.
 
-### Levels {#_levels_3}
+#### Levels {#_levels_3}
 
 - *FreeDM* has seen a major overhaul, with most maps being modified,
   with new additions and removals of the weaker levels. It now benefits
@@ -172,7 +172,7 @@ page.
 
 - All levels are now guaranteed to have co-op and deathmatch starts.
 
-### Graphics {#_graphics}
+#### Graphics {#_graphics}
 
 - New power-up (stealth, overdrive, and ultra-overdrive) sprites.
 
@@ -188,7 +188,7 @@ page.
 
 - Tweaked player sprites and HUD face by Ferk.
 
-### Music {#_music_2}
+#### Music {#_music_2}
 
 - New tracks in C1M2, C2M3, C2M8, MAP03, MAP12, MAP22, MAP25, MAP26,
   MAP27, DM03, DM06, DM09, DM17, DM24, DM31, and DM32.
@@ -197,7 +197,7 @@ page.
   format must always be MIDI. This makes it easy on music composers to
   actually work with the files.
 
-### Unix script and metadata {#_unix_script_and_metadata}
+#### Unix script and metadata {#_unix_script_and_metadata}
 
 - Metainfo (formerly appdata) and desktop files have been brought up to
   the latest standard specifications and recommendations, using
@@ -212,7 +212,7 @@ page.
 - The script no longer tries to look for `boom`, `zdoom`, nor `prboom`
   by default, as these are ports no longer maintained.
 
-### Build system {#_build_system_2}
+#### Build system {#_build_system_2}
 
 - Freedoom's build system now has a hard dependency on Python 3, in
   anticipation of Python 2's end-of-life.
@@ -228,7 +228,7 @@ page.
   Makefile to control the AsciiDoc implementation used to generate HTML
   and man page files.
 
-## [2017-07-18: Freedoom 0.11.3 released](#freedoom-0.11.3)[]{#freedoom-0.11.3} {#_2017_07_18:_freedoom_0_11_3_released}
+### [2017-07-18: Freedoom 0.11.3 released](#freedoom-0.11.3)[]{#freedoom-0.11.3} {#_2017_07_18:_freedoom_0_11_3_released}
 
 This point release is only to allow building from source with
 [DeuTex](https://github.com/Doom-Utils/deutex) 5.0, and thus is
@@ -236,7 +236,7 @@ considered unnecessary for any purpose other than distribution
 packaging. There are no level, sprite, sound, music, or other asset
 changes from 0.11.2.
 
-## [2017-03-15: Freedoom 0.11.2 released](#freedoom-0.11.2)[]{#freedoom-0.11.2} {#_2017_03_15:_freedoom_0_11_2_released}
+### [2017-03-15: Freedoom 0.11.2 released](#freedoom-0.11.2)[]{#freedoom-0.11.2} {#_2017_03_15:_freedoom_0_11_2_released}
 
 Solving a few more issues found in the previous release, this point
 release is more dry than the last one, but we hope that it just refines
@@ -255,7 +255,7 @@ the game to make it better than before.
 - Cleaned up title screen using the *Freedoom* font for *Phase 1* and
   *Phase 2* on screen.
 
-## [2017-02-22: Freedoom 0.11.1 released](#freedoom-0.11.1)[]{#freedoom-0.11.1} {#_2017_02_22:_freedoom_0_11_1_released}
+### [2017-02-22: Freedoom 0.11.1 released](#freedoom-0.11.1)[]{#freedoom-0.11.1} {#_2017_02_22:_freedoom_0_11_1_released}
 
 We've had quite a good reception for 0.11 and are thankful to everyone
 sending feedback, both praise and criticism, we use it all for improving
@@ -285,7 +285,7 @@ the 0.11 release, and adds new resources.
 
 - More new music tracks, providing better vanilla compatibility.
 
-## [2017-02-16: Freedoom 0.11 released](#freedoom-0.11)[]{#freedoom-0.11} {#_2017_02_16:_freedoom_0_11_released}
+### [2017-02-16: Freedoom 0.11 released](#freedoom-0.11)[]{#freedoom-0.11} {#_2017_02_16:_freedoom_0_11_released}
 
 Another year, and one of *Freedoom*'s biggest updates has arrived! One
 of the major developments we've had is the elimination of Boom as the

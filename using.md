@@ -12,13 +12,13 @@ others, please let us know by filing an issue or pull request on the
 [website project at
 GitHub](https://github.com/freedoom/freedoom.github.io).
 
-# Applications {#_applications}
+## Applications {#_applications}
 
 - [Freedoom for Android](https://github.com/mkrupczak3/GZDoom-Android) -
   a GZDoom Android port that comes pre-bundled with the singleplayer
   *Freedoom* campaigns.
 
-# Standalone Games {#_standalone_games}
+## Standalone Games {#_standalone_games}
 
 - [Blasphemer](https://github.com/Blasphemer) - a project to do for
   *Heretic* what *Freedoom* does for *Doom*.
@@ -48,7 +48,7 @@ GitHub](https://github.com/freedoom/freedoom.github.io).
 - [Gloomy Dungeons](https://mobile.zame-dev.org/gloomy) - a *very*
   retro-style FPS, think like pre-*Doom*, pre-*Rise of the Triad*.
 
-# Mods {#_mods}
+## Mods {#_mods}
 
 - [Barista](https://zdoom.org/wiki/Barista) - a ZDoom mod \`\`inspired
   by the *Doom* Bible, *Marathon* and *Half-Life*. It uses resources

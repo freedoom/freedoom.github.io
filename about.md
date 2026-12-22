@@ -1,7 +1,7 @@
 ---
 title: What is Freedoom?
 ---
-# A free FPS action game {#_a_free_fps_action_game}
+## A free FPS action game {#_a_free_fps_action_game}
 
 ::: {wrapper="1" alt="Freedoom Screenshot" float="right" link="screenshots.html"}
 ![](img/screenshots/tn_p2_1.jpg)
@@ -33,7 +33,7 @@ campaigns and one collection of multiplayer deathmatch arenas
 <div style="clear:both; height: 15px;">
 </div>
 
-# A compatible free replacement {#_a_compatible_free_replacement}
+## A compatible free replacement {#_a_compatible_free_replacement}
 
 youtube
 
@@ -55,7 +55,7 @@ achieve that aim by contributing to the project!
 <div style="clear:both; height: 15px;">
 </div>
 
-# A collection of reusable artwork {#_a_collection_of_reusable_artwork}
+## A collection of reusable artwork {#_a_collection_of_reusable_artwork}
 
 ::: {wrapper="1" alt="Screenshot showing textures" float="right"}
 ![](img/flats-thumb.png)
