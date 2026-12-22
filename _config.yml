@@ -7,3 +7,9 @@ theme: minima
 plugins:
   - jekyll-feed
   - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""          # all files
+    values:
+      layout: "default"
