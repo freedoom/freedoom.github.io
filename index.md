@@ -14,7 +14,7 @@ page.
 
 ## Project News {#_project_news}
 
-### [2024-01-29: Freedoom 0.13.0 released](#freedoom-0.13.0)[]{#freedoom-0.13.0} {#_2024_01_29:_freedoom_0_13_0_released}
+### [2024-01-29: Freedoom 0.13.0 released](#freedoom-0.13.0)
 
 #### General {#_general}
 
@@ -101,7 +101,7 @@ page.
 - Wolfenstein replacements completely redone, designed to work as
   seamlessly with other textures as possible. A few are also added.
 
-### [2019-10-22: Freedoom 0.12.1 released](#freedoom-0.12.1)[]{#freedoom-0.12.1} {#_2019_10_22:_freedoom_0_12_1_released}
+### [2019-10-22: Freedoom 0.12.1 released](#freedoom-0.12.1)
 
 #### General {#_general_2}
 
@@ -130,7 +130,7 @@ page.
   IWADs independently (and thus getting their own /usr/share/doc
   directories, for instance).
 
-### [2019-10-10: Freedoom 0.12.0 released](#freedoom-0.12.0)[]{#freedoom-0.12.0} {#_2019_10_10:_freedoom_0_12_0_released}
+### [2019-10-10: Freedoom 0.12.0 released](#freedoom-0.12.0)
 
 #### General {#_general_3}
 
@@ -225,7 +225,7 @@ page.
   Makefile to control the AsciiDoc implementation used to generate HTML
   and man page files.
 
-### [2017-07-18: Freedoom 0.11.3 released](#freedoom-0.11.3)[]{#freedoom-0.11.3} {#_2017_07_18:_freedoom_0_11_3_released}
+### [2017-07-18: Freedoom 0.11.3 released](#freedoom-0.11.3)
 
 This point release is only to allow building from source with
 [DeuTex](https://github.com/Doom-Utils/deutex) 5.0, and thus is
@@ -233,7 +233,7 @@ considered unnecessary for any purpose other than distribution
 packaging. There are no level, sprite, sound, music, or other asset
 changes from 0.11.2.
 
-### [2017-03-15: Freedoom 0.11.2 released](#freedoom-0.11.2)[]{#freedoom-0.11.2} {#_2017_03_15:_freedoom_0_11_2_released}
+### [2017-03-15: Freedoom 0.11.2 released](#freedoom-0.11.2)
 
 Solving a few more issues found in the previous release, this point
 release is more dry than the last one, but we hope that it just refines
@@ -252,7 +252,7 @@ the game to make it better than before.
 - Cleaned up title screen using the *Freedoom* font for *Phase 1* and
   *Phase 2* on screen.
 
-### [2017-02-22: Freedoom 0.11.1 released](#freedoom-0.11.1)[]{#freedoom-0.11.1} {#_2017_02_22:_freedoom_0_11_1_released}
+### [2017-02-22: Freedoom 0.11.1 released](#freedoom-0.11.1)
 
 We've had quite a good reception for 0.11 and are thankful to everyone
 sending feedback, both praise and criticism, we use it all for improving
@@ -282,7 +282,7 @@ the 0.11 release, and adds new resources.
 
 - More new music tracks, providing better vanilla compatibility.
 
-### [2017-02-16: Freedoom 0.11 released](#freedoom-0.11)[]{#freedoom-0.11} {#_2017_02_16:_freedoom_0_11_released}
+### [2017-02-16: Freedoom 0.11 released](#freedoom-0.11)
 
 Another year, and one of *Freedoom*'s biggest updates has arrived! One
 of the major developments we've had is the elimination of Boom as the
