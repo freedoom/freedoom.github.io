@@ -17,50 +17,50 @@ will be cropped to 320x240 to match the Chocolate.
 The following screenshots are from *Freedoom: Phase 1* on Chocolate
 Doom:
 
-![](img/screenshots/tn_p1_1.jpg){link="img/screenshots/p1_1.png"}
-![](img/screenshots/tn_p1_2.jpg){link="img/screenshots/p1_2.png"}
-![](img/screenshots/tn_p1_3.jpg){link="img/screenshots/p1_3.png"}
-![](img/screenshots/tn_p1_4.jpg){link="img/screenshots/p1_4.png"}
+{% include sshot_link.html image="p1_1.png" -%}
+{%- include sshot_link.html image="p1_2.png" -%}
+{%- include sshot_link.html image="p1_3.png" -%}
+{%- include sshot_link.html image="p1_4.png" %}
 
 The following screenshots are from *Freedoom: Phase 1* on GZDoom:
 
-![](img/screenshots/tn_p1_5.jpg){link="img/screenshots/p1_5.jpg"}
-![](img/screenshots/tn_p1_6.jpg){link="img/screenshots/p1_6.jpg"}
-![](img/screenshots/tn_p1_7.jpg){link="img/screenshots/p1_7.jpg"}
-![](img/screenshots/tn_p1_8.jpg){link="img/screenshots/p1_8.jpg"}
+{% include sshot_link.html image="p1_5.jpg" -%}
+{%- include sshot_link.html image="p1_6.jpg" -%}
+{%- include sshot_link.html image="p1_7.jpg" -%}
+{%- include sshot_link.html image="p1_8.jpg" %}
 
 ## Phase 2 {#_phase_2}
 
 The following screenshots are from *Freedoom: Phase 2* on Chocolate
 Doom:
 
-![](img/screenshots/tn_p2_1.jpg){link="img/screenshots/p2_1.png"}
-![](img/screenshots/tn_p2_2.jpg){link="img/screenshots/p2_2.png"}
-![](img/screenshots/tn_p2_3.jpg){link="img/screenshots/p2_3.png"}
-![](img/screenshots/tn_p2_4.jpg){link="img/screenshots/p2_4.png"}
+{% include sshot_link.html image="p2_1.png" -%}
+{%- include sshot_link.html image="p2_2.png" -%}
+{%- include sshot_link.html image="p2_3.png" -%}
+{%- include sshot_link.html image="p2_4.png" %}
 
 The following screenshots are from *Freedoom: Phase 2* on GZDoom:
 
-![](img/screenshots/tn_p2_5.jpg){link="img/screenshots/p2_5.jpg"}
-![](img/screenshots/tn_p2_6.jpg){link="img/screenshots/p2_6.jpg"}
-![](img/screenshots/tn_p2_7.jpg){link="img/screenshots/p2_7.jpg"}
-![](img/screenshots/tn_p2_8.jpg){link="img/screenshots/p2_8.jpg"}
+{% include sshot_link.html image="p2_5.jpg" -%}
+{%- include sshot_link.html image="p2_6.jpg" -%}
+{%- include sshot_link.html image="p2_7.jpg" -%}
+{%- include sshot_link.html image="p2_8.jpg" %}
 
 ## FreeDM {#_freedm}
 
 The following screenshots are from *FreeDM* on Chocolate Doom:
 
-![](img/screenshots/tn_dm_1.jpg){link="img/screenshots/dm_1.png"}
-![](img/screenshots/tn_dm_2.jpg){link="img/screenshots/dm_2.png"}
-![](img/screenshots/tn_dm_3.jpg){link="img/screenshots/dm_3.png"}
-![](img/screenshots/tn_dm_4.jpg){link="img/screenshots/dm_4.png"}
+{% include sshot_link.html image="dm_1.png" -%}
+{%- include sshot_link.html image="dm_2.png" -%}
+{%- include sshot_link.html image="dm_3.png" -%}
+{%- include sshot_link.html image="dm_4.png" %}
 
 The following screenshots are from *FreeDM* on GZDoom:
 
-![](img/screenshots/tn_dm_5.jpg){link="img/screenshots/dm_5.jpg"}
-![](img/screenshots/tn_dm_6.jpg){link="img/screenshots/dm_6.jpg"}
-![](img/screenshots/tn_dm_7.jpg){link="img/screenshots/dm_7.jpg"}
-![](img/screenshots/tn_dm_8.jpg){link="img/screenshots/dm_8.jpg"}
+{% include sshot_link.html image="dm_5.jpg" -%}
+{%- include sshot_link.html image="dm_6.jpg" -%}
+{%- include sshot_link.html image="dm_7.jpg" -%}
+{%- include sshot_link.html image="dm_8.jpg" %}
 
 ## Copyright licenses for these screenshots {#_copyright_licenses_for_these_screenshots}
 
