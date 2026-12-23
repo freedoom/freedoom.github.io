@@ -32,10 +32,7 @@ campaigns and one collection of multiplayer deathmatch arenas
 
 ## A compatible free replacement {#_a_compatible_free_replacement}
 
-youtube
-
-: Rc4zIP1S6-I\[width=320,height=180,style=\"float:right;\"\]
-
+{% include youtube_embed.html id="Rc4zIP1S6-I" width="320" height="180" style="float:right;" %}
 There is a massive decades-long [back
 catalog](https://doomwiki.org/wiki/Idgames_archive) containing thousands
 of *Doom* levels and other mods made by fans of the original game.
