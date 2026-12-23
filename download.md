@@ -7,7 +7,7 @@ title: Download
 single-player focused game, split in two parts, each of which is
 compatible with different versions of the classic *Doom* franchise from
 id Software. The second is a multiplayer-focused experience for the
-popular \`\`deathmatch'' game mode.
+popular "deathmatch" game mode.
 
 [Freedoom: Phase 1+2](https://github.com/freedoom/freedoom/releases/download/v0.13.0/freedoom-0.13.0.zip)
 
@@ -80,7 +80,7 @@ The following engines are recommended by the *Freedoom* project:
     with enormous customizability for both authors and players. Many mods
     released for _Doom_ and _Freedoom_ have been developed around its unique
     features. It does, however, deviate significantly from the original Doom
-    gameplay and aesthetics and cannot play any gameplay recordings (``demos'')
+    gameplay and aesthetics and cannot play any gameplay recordings ("demos")
     that would otherwise work with the _Doom_ engine.
 
 These engines, and [many others](https://doomwiki.org/wiki/Source_port),

@@ -50,11 +50,11 @@ GitHub](https://github.com/freedoom/freedoom.github.io).
 
 ## Mods {#_mods}
 
-- [Barista](https://zdoom.org/wiki/Barista) - a ZDoom mod \`\`inspired
+- [Barista](https://zdoom.org/wiki/Barista) - a ZDoom mod "inspired
   by the *Doom* Bible, *Marathon* and *Half-Life*. It uses resources
   derived from *Freedoom* and various other sources, enough to replace
   everything needed by the single map and therefore work as a
-  stand-alone.''
+  stand-alone."
 
 - [Hideous Destructor](https://codeberg.org/mc776/hideousdestructor) - a
   GZDoom mod for both *Doom* and *Freedoom* that leans into the
