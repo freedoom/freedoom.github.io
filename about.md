@@ -3,10 +3,7 @@ title: What is Freedoom?
 ---
 ## A free FPS action game {#_a_free_fps_action_game}
 
-::: {wrapper="1" alt="Freedoom Screenshot" float="right" link="screenshots.html"}
-![](img/screenshots/tn_p2_1.jpg)
-:::
-
+![Freedoom screenshot](img/screenshots/tn_p2_1.jpg){: style="float: right" link="screenshots.html"}
 In 1999 [id Software](https://www.idsoftware.com/) released the source
 code to their classic game
 [*Doom*](https://en.wikipedia.org/wiki/Doom_(1993_video_game)) (under
@@ -57,10 +54,7 @@ achieve that aim by contributing to the project!
 
 ## A collection of reusable artwork {#_a_collection_of_reusable_artwork}
 
-::: {wrapper="1" alt="Screenshot showing textures" float="right"}
-![](img/flats-thumb.png)
-:::
-
+![Screenshot showing textures](img/flats-thumb.png){: style="float: right"}
 *Freedoom* contains hundreds of original textures, sound effects and
 music tracks that can be reused royalty-free by *Doom* level authors and
 other independent game developers.

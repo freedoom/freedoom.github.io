@@ -1,10 +1,7 @@
 ---
 title: Home
 ---
-::: {wrapper="1" alt="Freedoom Screenshot" float="right" link="screenshots.html"}
-![](img/screenshots/tn_p1_3.jpg)
-:::
-
+![Freedoom Screenshot](img/screenshots/tn_p1_3.jpg){: style="float: right" link="screenshots.html"}
 The Freedoom project aims to provide all the content needed to form a
 complete, entirely
 [free/libre](https://www.gnu.org/philosophy/free-sw.html) game for the

@@ -14,9 +14,7 @@ We are interested in translating Freedoom's manual into more languages.
 If you speak other languages not listed above, we could use your help!
 Join the Freedoom Discord and ask how you can help out.
 
-::: {wrapper="1" alt="Photo of printed Freedoom manual" float="right" width="200px"}
-![](img/printed-freedoom-manual.jpg)
-:::
+![Photo of printed Freedoom manual](img/printed-freedoom-manual.jpg){: style="float: right" width="200" link="screenshots.html"}
 
 ## Printed manuals {#_printed_manuals}
 
