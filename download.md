@@ -9,17 +9,17 @@ compatible with different versions of the classic *Doom* franchise from
 id Software. The second is a multiplayer-focused experience for the
 popular "deathmatch" game mode.
 
-[Freedoom: Phase 1+2](https://github.com/freedoom/freedoom/releases/download/v0.13.0/freedoom-0.13.0.zip)
+[Freedoom: Phase 1+2](https://github.com/freedoom/freedoom/releases/download/v{{ site.relversion }}/freedoom-{{ site.relversion }}.zip)
 : _Phase 1_ is the first part of the single-player game, containing four episodes which are nine levels each, smoothly paced for beginner players. It is compatible with mods for the original _Doom_ and _The Ultimate Doom_.
 : _Phase 2_ is the second major part of the single-player game, a massive 32-level episode expanding upon the same concepts present in _Phase 1_, as well as containing additional monsters and the double-barreled shotgun!  The levels in this game tend to demand more skillful play than the previous episodes. It is compatible with mods for _Doom II_.
 
 <!-- -->
 
-[FreeDM](https://github.com/freedoom/freedoom/releases/download/v0.13.0/freedm-0.13.0.zip)
+[FreeDM](https://github.com/freedoom/freedoom/releases/download/v{{ site.relversion }}/freedm-{{ site.relversion }}.zip)
 : _FreeDM_ is a fast-paced competitive deathmatch game, part of the Freedoom project. Rather than the usual single-player focused levels, these contain no monsters and are intended for deathmatch only. It is compatible with mods for _Doom II_.
 
 To verify the ZIP files linked to above check out the assets attached to
-[the release](https://github.com/freedoom/freedoom/releases/tag/v0.13.0),
+[the release](https://github.com/freedoom/freedoom/releases/tag/v{{ site.relversion }}),
 which includes the digital signatures and checksums / hashes.
 
 ## Engine {#_engine}
