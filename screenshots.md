@@ -66,5 +66,5 @@ The following screenshots are from *FreeDM* on GZDoom:
 
 These screenshots are all available for reuse under the same license as
 *Freedoom* itself, which may be found at
-[COPYING.adoc](https://github.com/freedoom/freedoom/blob/master/COPYING.adoc)
+[COPYING.md](https://github.com/freedoom/freedoom/blob/master/COPYING.md)
 (COPYING.txt in compiled zip files) in the *Freedoom* source tree.

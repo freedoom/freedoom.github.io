@@ -4,7 +4,7 @@ title: Other Projects Using Freedoom Assets
 Since [*Freedoom* is free](about.html), some other projects have used
 *Freedoom*'s assets. We think this is a great use of the project and
 should be encouraged. (Please be mindful of the
-[license](https://github.com/freedoom/freedoom/blob/master/COPYING.adoc),
+[license](https://github.com/freedoom/freedoom/blob/master/COPYING.md),
 though.)
 
 Here are an arbitrarily selected few that we know about. If you find any

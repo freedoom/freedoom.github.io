@@ -57,7 +57,7 @@ music tracks that can be reused royalty-free by *Doom* level authors and
 other independent game developers.
 
 *Freedoom* is liberally licensed under the [BSD
-license](https://github.com/freedoom/freedoom/blob/master/COPYING.adoc) -
+license](https://github.com/freedoom/freedoom/blob/master/COPYING.md) -
 all you need is to include that same copyright statement and credit the
 *Freedoom* project.
 
