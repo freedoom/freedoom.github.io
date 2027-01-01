@@ -23,6 +23,7 @@ https://github.com/freedoom/freedoom.github.io[website project at GitHub].
  * https://mr795.itch.io/lost-in-hell[Lost In Hell] - a game that combines elements from _Freedoom_ and http://www.doomlegends.com/tpd/frames.html[_The People's Doom_].
  * http://www.indiedb.com/games/doominator-wave-survival[Doominator Wave Survival] - a wave-based survival FPS.
  * https://mobile.zame-dev.org/gloomy[Gloomy Dungeons] - a _very_ retro-style FPS, think like pre-_Doom_, pre-_Rise of the Triad_.
+ * https://github.com/nxs8739/Bolt-Pit[Bolt Pit] - a free, open-source homebrew arena FPS for the Nintendo GameCube and Dolphin, featuring offline bot matches and online multiplayer for up to eight players using _FreeDM_ assets.
 
 == Mods
 
